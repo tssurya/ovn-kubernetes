@@ -5,6 +5,11 @@
     "aliases": []
   },
   {
+    "version": "doc-helm-image-tag",
+    "title": "doc-helm-image-tag (Stable)",
+    "aliases": []
+  },
+  {
     "version": "cut-1.2",
     "title": "cut-1.2 (Legacy)",
     "aliases": []
